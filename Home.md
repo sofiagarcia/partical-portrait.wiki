@@ -1,5 +1,7 @@
 Welcome to the partical-portrait wiki!
 
+https://sofiagarcia.github.io/partical-portrait-web/index.html
+
 #Introduction
 Particle Portrait was created out of a necessary pivot. While working on my final project, my initial goal was set up a camera and connect to the Kairos Human Analytic API, analyzing a user's emotion and returning a new image based on the given values. However, I found out a week before my final that my trial to the API had ended, and I'm cheap. I decided to stick with the video capture and play around with mouse interaction and particle systems (like in abstractArt.me)
 
